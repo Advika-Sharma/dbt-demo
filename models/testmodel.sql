@@ -1,0 +1,1 @@
+select id,name from test_table
